@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customers - DMS Dashboard</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#f4f6f9;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+  width:100%;
+  background:#149bd7;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:20px 40px;
+}
+
+/* Logo */
+
+.logo{
+  color:white;
+  font-size:28px;
+  font-weight:bold;
+}
+
+/* Menu */
+
+.menu{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+.menu li a{
+  color:white;
+  text-decoration:none;
+  padding:10px 15px;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+.menu li a:hover{
+  background:rgba(255,255,255,0.2);
+}
+
+.menu li a.active{
+  background:rgba(255,255,255,0.2);
+}
+
+/* ================= MAIN CONTENT ================= */
+
+.main{
+  padding:40px;
+}
+
+/* Header */
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+}
+
+.header h1{
+  color:#333;
+}
+
+.search-box input{
+  padding:10px;
+  width:250px;
+  border:1px solid #ccc;
+  border-radius:8px;
+}
+
+/* ================= CUSTOMER TABLE ================= */
+
+.table-container{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+table th{
+  background:#149bd7;
+  color:white;
+  padding:15px;
+  text-align:left;
+}
+
+table td{
+  padding:15px;
+  border-bottom:1px solid #ddd;
+}
+
+/* Customer Status */
+
+.status{
+  padding:6px 12px;
+  border-radius:20px;
+  color:white;
+  font-size:12px;
+  font-weight:bold;
+}
+
+.active-status{
+  background:green;
+}
+
+.inactive-status{
+  background:red;
+}
+
+/* Buttons */
+
+.btn{
+  padding:8px 14px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  color:white;
+}
+
+.view{
+  background:#149bd7;
+}
+
+.delete{
+  background:red;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .menu{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .header{
+    flex-direction:column;
+    gap:15px;
+    align-items:flex-start;
+  }
+
+  table{
+    font-size:14px;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+  <div class="logo">
+    DMS Dashboard
+  </div>
+
+  <ul class="menu">
+
+    <li><a href="dashboard.html">Dashboard</a></li>
+
+    <li><a href="orders.html">Orders</a></li>
+
+    <li><a href="products.html">Products</a></li>
+
+    <li><a href="inventory.html">Inventory</a></li>
+
+    <li><a href="customers.html" class="active">Customers</a></li>
+
+    <li><a href="reports.html">Reports</a></li>
+    <li>
+  <a href="index.html" class="logout">Logout</a>
+</li>
+
+  </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main">
+
+  <!-- Header -->
+
+  <div class="header">
+
+    <h1>Customers Management</h1>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search customers...">
+    </div>
+
+  </div>
+
+  <!-- Customers Table -->
+
+  <div class="table-container">
+
+    <table>
+
+      <thead>
+
+        <tr>
+          <th>Customer ID</th>
+          <th>Customer Name</th>
+          <th>Clinic/Hospital</th>
+          <th>Contact Number</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td>3001</td>
+          <td>Juan Dela Cruz</td>
+          <td>Metro Health</td>
+          <td>09123456789</td>
+          <td>
+            <span class="status active-status">Active</span>
+          </td>
+          <td>
+            <button class="btn view">View</button>
+            <button class="btn delete">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>3002</td>
+          <td>Maria Santos</td>
+          <td>CarePlus Hospital</td>
+          <td>09987654321</td>
+          <td>
+            <span class="status active-status">Active</span>
+          </td>
+          <td>
+            <button class="btn view">View</button>
+            <button class="btn delete">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>3003</td>
+          <td>Pedro Reyes</td>
+          <td>Wellness Center</td>
+          <td>09112223344</td>
+          <td>
+            <span class="status inactive-status">Inactive</span>
+          </td>
+          <td>
+            <button class="btn view">View</button>
+            <button class="btn delete">Delete</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td>3004</td>
+          <td>Ana Lopez</td>
+          <td>St. Mary Clinic</td>
+          <td>09998887766</td>
+          <td>
+            <span class="status active-status">Active</span>
+          </td>
+          <td>
+            <button class="btn view">View</button>
+            <button class="btn delete">Delete</button>
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</div>
+
+</body>
+</html>

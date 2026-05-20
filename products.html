@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Products - DMS Dashboard</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#f4f6f9;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+  width:100%;
+  background:#149bd7;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:20px 40px;
+}
+
+/* Logo */
+
+.logo{
+  color:white;
+  font-size:28px;
+  font-weight:bold;
+}
+
+/* Menu */
+
+.menu{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+.menu li a{
+  color:white;
+  text-decoration:none;
+  padding:10px 15px;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+.menu li a:hover{
+  background:rgba(255,255,255,0.2);
+}
+
+.menu li a.active{
+  background:rgba(255,255,255,0.2);
+}
+
+/* ================= MAIN CONTENT ================= */
+
+.main{
+  padding:40px;
+}
+
+/* Header */
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:30px;
+}
+
+.header h1{
+  color:#333;
+}
+
+.search-box input{
+  padding:10px;
+  width:250px;
+  border:1px solid #ccc;
+  border-radius:8px;
+}
+
+/* ================= PRODUCT CARDS ================= */
+
+.products{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+/* Product Card */
+
+.product-card{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+.product-card h3{
+  color:#149bd7;
+  margin-bottom:10px;
+}
+
+.product-card p{
+  margin-bottom:8px;
+  color:#555;
+}
+
+/* Buttons */
+
+.btn{
+  margin-top:10px;
+  padding:10px 15px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  color:white;
+  background:#149bd7;
+}
+
+.btn:hover{
+  background:#0d7fb2;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+  .products{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .menu{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .header{
+    flex-direction:column;
+    gap:15px;
+    align-items:flex-start;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .products{
+    grid-template-columns:1fr;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+  <div class="logo">
+    DMS Dashboard
+  </div>
+
+  <ul class="menu">
+
+    <li><a href="dashboard.html">Dashboard</a></li>
+
+    <li><a href="orders.html">Orders</a></li>
+
+    <li><a href="products.html">Products</a></li>
+
+    <li><a href="inventory.html">Inventory</a></li>
+
+    <li><a href="customers.html">Customers</a></li>
+
+    <li><a href="reports.html">Reports</a></li>
+    <li>
+  <a href="index.html" class="logout">Logout</a>
+</li>
+
+  </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main">
+
+  <!-- Header -->
+
+  <div class="header">
+
+    <h1>Products Management</h1>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search products...">
+    </div>
+
+  </div>
+
+  <!-- Products -->
+
+  <div class="products">
+
+    <!-- Product 1 -->
+
+    <div class="product-card">
+
+      <img src="https://i0.wp.com/www.medtecs.com/wp-content/uploads/Adult-Medical-Face-Mask.jpg" alt="Face Masks">
+
+      <h3>Face Masks</h3>
+
+      <p><strong>Price:</strong> ₱250</p>
+
+      <p><strong>Stock:</strong> 150 Boxes</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 2 -->
+
+    <div class="product-card">
+
+      <img src="https://medias.watsons.com.ph/publishing/WTCPH-50024488-front-zoom.jpg?version=1734147893" alt="Surgical Gloves">
+
+      <h3>Surgical Gloves</h3>
+
+      <p><strong>Price:</strong> ₱500</p>
+
+      <p><strong>Stock:</strong> 80 Boxes</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 3 -->
+
+    <div class="product-card">
+
+      <img src="https://bioscint.com/wp-content/uploads/2020/09/3.-Syringes.png" alt="Syringes">
+
+      <h3>Syringes</h3>
+
+      <p><strong>Price:</strong> ₱350</p>
+
+      <p><strong>Stock:</strong> 200 Packs</p>
+
+      <button class="btn">View Details</button>
+
+     </div>
+
+    <!-- Product 4 -->
+
+    <div class="product-card">
+
+      <img src="https://www.gwsmed.com/backend/assets/images/product/wordpress/2019/11/RESP01_GWS.jpg" alt="Neonatal Resuscitation">
+
+      <h3>Neonatal Resuscitation</h3>
+
+      <p><strong>Price:</strong> ₱1,700</p>
+
+      <p><strong>Stock:</strong> 25 units</p>
+
+      <button class="btn">View Details</button>
+      
+     </div>
+
+    <!-- Product 5-->
+
+    <div class="product-card">
+
+      <img src="https://preciseflight.com/wp-content/uploads/2026/03/all-oxygen-cylinders-1_3x2.jpg" alt="Oxygen tank">
+
+      <h3>Oxygen tank</h3>
+
+      <p><strong>Price:</strong> ₱5,000</p>
+
+      <p><strong>Stock:</strong> 10 units</p>
+
+      <button class="btn">View Details</button>
+    
+      </div>
+
+    <!-- Product 6-->
+
+    <div class="product-card">
+
+      <img src="https://homehealthcare.com.ph/cdn/shop/products/63.jpg?v=1655783893" alt="Walker (Standard)">
+
+      <h3>Walker (Standard)</h3>
+
+      <p><strong>Price:</strong> ₱8,000</p>
+
+      <p><strong>Stock:</strong> 15 units</p>
+
+      <button class="btn">View Details</button>
+
+      </div>
+
+    <!-- Product 7-->
+
+    <div class="product-card">
+
+      <img src="https://philmedicalsupplies.com/wp-content/uploads/2025/01/6-55.png" alt="Oxygen Regulator">
+
+      <h3>Oxygen Regulator</h3>
+
+      <p><strong>Price:</strong> ₱1,200</p>
+
+      <p><strong>Stock:</strong> 20 units</p>
+
+      <button class="btn">View Details</button>
+
+     </div>
+
+    <!-- Product 8-->
+
+    <div class="product-card">
+
+      <img src="https://philmedicalsupplies.com/wp-content/uploads/2025/01/1-54.png" alt="Oxygen Mask">
+
+      <h3>Oxygen Mask</h3>
+
+      <p><strong>Price:</strong> ₱1,500</p>
+
+      <p><strong>Stock:</strong> 25 units</p>
+
+      <button class="btn">View Details</button>
+
+     </div>
+
+    <!-- Product 9-->
+
+    <div class="product-card">
+
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/018/793/651/small/pair-of-underarm-crutches-isolated-on-white-photo.jpg" alt="Walker Crutches">
+
+      <h3>Walker Crutches</h3>
+
+      <p><strong>Price:</strong> ₱2,500</p>
+
+      <p><strong>Stock:</strong>10 units</p>
+
+      <button class="btn">View Details</button>
+
+     </div>
+
+    <!-- Product 10-->
+
+    <div class="product-card">
+
+      <img src="https://globalhealthcare.net/usa/wp-content/uploads/sites/12/2021/03/Microporous_tape_paper_surgical_adhesive_bandage.jpg" alt="Microporous Tape">
+
+      <h3>Microporous Tape</h3>
+
+      <p><strong>Price:</strong> ₱500</p>
+
+      <p><strong>Stock:</strong> 50 units</p>
+
+      <button class="btn">View Details</button>
+
+     </div>
+
+    <!-- Product 11-->
+
+    <div class="product-card">
+
+      <img src="https://www.gstc.com/wp-content/uploads/2025/08/iv-cannula-with-wings-with-port-.webp" alt="IV Cannula">
+
+      <h3>IV Cannula</h3>
+
+      <p><strong>Price:</strong> ₱800</p>
+
+      <p><strong>Stock:</strong> 30 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 12-->
+
+    <div class="product-card">
+
+      <img src="https://medicalshop.ph/image/cache/catalog/Urosenz/Latex%20Foley%20Catheter/3way/TMS-Urosenz-Latex-Foley-Catheter,-3-Way1-1000x1000.jpg" alt="Foley Catheter">
+
+      <h3>Foley Catheter</h3>
+
+      <p><strong>Price:</strong> ₱1,200</p>
+
+      <p><strong>Stock:</strong> 20 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 13-->
+
+    <div class="product-card">
+
+      <img src="https://i5.walmartimages.com/seo/Blood-Glucose-Monitor-Kit-Blood-Glucose-Meter-Glucometer-Kit-50-Glucometer-Strips-50-Lancets-Lancing-Device-Carrying-Case_2bd00e4f-2335-4ec9-a4b3-deea4e1754e8.36652c702733739ae3c7c2b807406b02.jpeg" alt="Gloucometer kit">
+
+      <h3>Gloucometer kit</h3>
+
+      <p><strong>Price:</strong> ₱1,500</p>
+
+      <p><strong>Stock:</strong> 25 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 14-->
+
+    <div class="product-card">
+
+      <img src="https://www.medigenix.co.uk/user/products/large/Rossmax-aneroid-blood-pressure-monitor-GB101.jpg" alt="Sphygmomanometer">
+
+      <h3>Sphygmomanometer</h3>
+
+      <p><strong>Price:</strong> ₱1,200</p>
+
+      <p><strong>Stock:</strong> 20 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 15-->
+
+    <div class="product-card">
+
+      <img src="https://hitonlineshop.com/wp-content/uploads/2017/07/Premium-Surgical-Gown-2.jpg" alt="Surgical Gown">
+
+      <h3>Surgical Gown</h3>
+
+      <p><strong>Price:</strong> ₱1,200</p>
+
+      <p><strong>Stock:</strong> 20 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 16-->
+
+    <div class="product-card">
+
+      <img src="https://engiomed.ae/wp-content/uploads/2022/04/suction-machine.jpg" alt="Suction Machine">
+
+      <h3>Suction Machine</h3>
+
+      <p><strong>Price:</strong> ₱2,500</p>
+
+      <p><strong>Stock:</strong> 10 units</p>
+
+      <button class="btn">View Details</button>
+      
+    </div>
+
+    <!-- Product 17-->
+
+    <div class="product-card">
+
+      <img src="https://m.media-amazon.com/images/I/71drKoLY0GL.jpg" alt="tourniquet">
+
+      <h3>Tourniquet</h3>
+
+      <p><strong>Price:</strong> ₱500</p>
+
+      <p><strong>Stock:</strong> 30 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 18-->
+
+    <div class="product-card">
+
+      <img src="https://promedeast.com/wp-content/uploads/2021/09/Cervical-Collar-768x615.png" alt="Cervical Collar">
+
+      <h3>Cervical Collar</h3>
+
+      <p><strong>Price:</strong> ₱1,200</p>
+
+      <p><strong>Stock:</strong> 20 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 19-->
+
+    <div class="product-card">
+
+      <img src="https://www.healthcarehk.com/wp-content/uploads/2018/01/RELV-10001V1-scaled.jpg" alt="Arm Sling">
+
+      <h3>Arm Sling</h3>
+
+      <p><strong>Price:</strong> ₱800</p>
+
+      <p><strong>Stock:</strong> 30units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 20-->
+
+    <div class="product-card">
+
+      <img src="https://www.leybold-shop.com/media/phk/images/150dpi/667030.jpg" alt="Test Tube Holder">
+
+      <h3>Test Tube Holder</h3>
+
+      <p><strong>Price:</strong> ₱1,000</p>
+
+      <p><strong>Stock:</strong>25 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 21-->
+
+    <div class="product-card">
+
+      <img src="https://www.cramersportsmed.com/media/catalog/product/cache/13/image/800x800/9df78eab33525d08d6e5fb8d27136e95/b/a/bandagescissors191000_1.png" alt="Bandage Scicssors">
+
+      <h3>Bandage Scissors</h3>
+
+      <p><strong>Price:</strong> ₱500</p>
+
+      <p><strong>Stock:</strong> 30 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 22-->
+
+    <div class="product-card">
+
+      <img src="https://agnthos.se/4542-large_default/scalpel-handle-no-3-12cm.jpg" alt="Scalpel Handle">
+
+      <h3>Scalpel Handle</h3>
+
+      <p><strong>Price:</strong> ₱800</p>
+
+      <p><strong>Stock:</strong> 25 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 23-->
+
+    <div class="product-card">
+
+      <img src="https://globescientific.com/cdn/shop/collections/5912_cat.jpg?v=1757508940" alt="Urine Container">
+
+      <h3>Urine Container</h3>
+
+      <p><strong>Price:</strong> ₱500</p>
+
+      <p><strong>Stock:</strong> 25 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 24-->
+
+    <div class="product-card">
+
+      <img src="https://www.perfectseal.com/wp-content/uploads/2023/03/7-min-3.jpg" alt="Blood Bag">
+
+      <h3>Blood Bag</h3>
+
+      <p><strong>Price:</strong> ₱1,200</p>
+
+      <p><strong>Stock:</strong> 20 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 25-->
+
+    <div class="product-card">
+
+      <img src="https://www.hensomed.com/wp-content/uploads/sites/176/2018/01/Transparent-Film-Urine-Drainage-Bag-T-Valve.jpg" alt="Urine Bag">
+
+      <h3>Urine Bag</h3>
+
+      <p><strong>Price:</strong> ₱500</p>
+
+      <p><strong>Stock:</strong> 2 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 26-->
+
+    <div class="product-card">
+
+      <img src="https://cdn.open-pr.com/U/8/U827300316_g.jpg" alt="Ophthalmoscope">
+
+      <h3>Ophthalmoscope</h3>
+
+      <p><strong>Price:</strong> ₱1,200</p>
+
+      <p><strong>Stock:</strong> 20 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 27-->
+
+    <div class="product-card">
+
+      <img src="https://anoopsurgicalkota.com/wp-content/uploads/2025/05/Blood_Lancet_1_xu1XchR.webp" alt="Blood Lancet">
+
+      <h3>Blood Lancet</h3>
+
+      <p><strong>Price:</strong> ₱500</p>
+
+      <p><strong>Stock:</strong> 20 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 28-->
+
+    <div class="product-card">
+
+      <img src="https://amesco.ph/shop/wp-content/uploads/2021/12/Hot-Water-Bag-1L.jpg" alt="Hot Water Bag">
+
+      <h3>Hot Water Bag</h3>
+
+      <p><strong>Price:</strong> ₱500</p>
+
+      <p><strong>Stock:</strong> 2 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 29-->
+
+    <div class="product-card">
+
+      <img src="https://store.iloilosupermart.com/wp-content/uploads/2021/07/ism2.jpg" alt="Thermometer">
+
+      <h3>Thermometer</h3>
+
+      <p><strong>Price:</strong> ₱500</p>
+
+      <p><strong>Stock:</strong> 25 units</p>
+
+      <button class="btn">View Details</button>
+
+    </div>
+
+    <!-- Product 30-->
+
+    <div class="product-card">
+
+      <img src="https://www.medik-medical.com/data/watermark/20230106/63b787888599a.jpg" alt="Stretcher">
+
+      <h3>Stretcher</h3>
+
+      <p><strong>Price:</strong> ₱1,200</p>
+
+      <p><strong>Stock:</strong> 25 units</p>
+
+      <button class="btn">View Details</button>
+
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

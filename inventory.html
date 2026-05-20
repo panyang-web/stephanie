@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Inventory - DMS Dashboard</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#f4f6f9;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+  width:100%;
+  background:#149bd7;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:20px 40px;
+}
+
+/* Logo */
+
+.logo{
+  color:white;
+  font-size:28px;
+  font-weight:bold;
+}
+
+/* Menu */
+
+.menu{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+.menu li a{
+  color:white;
+  text-decoration:none;
+  padding:10px 15px;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+.menu li a:hover{
+  background:rgba(255,255,255,0.2);
+}
+
+.menu li a.active{
+  background:rgba(255,255,255,0.2);
+}
+
+/* ================= MAIN CONTENT ================= */
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .menu{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .header{
+    flex-direction:column;
+    gap:15px;
+    align-items:flex-start;
+  }
+
+  table{
+    font-size:14px;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+  <div class="logo">
+    DMS Dashboard
+  </div>
+
+  <ul class="menu">
+
+    <li><a href="dashboard.html">Dashboard</a></li>
+
+    <li><a href="orders.html">Orders</a></li>
+
+    <li><a href="products.html">Products</a></li>
+
+    <li><a href="inventory.html">Inventory</a></li>
+
+    <li><a href="customers.html" class="active">Customers</a></li>
+
+    <li><a href="reports.html">Reports</a></li>
+    <li>
+  <a href="index.html" class="logout">Logout</a>
+</li>
+
+  </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<<!-- Inventory Section -->
+<section class="inventory-section">
+    <div class="inventory-header">
+        <h1>Inventory Management</h1>
+
+        <input type="text" placeholder="Search inventory..." class="search-box">
+    </div>
+
+    <div class="inventory-table-container">
+        <table class="inventory-table">
+            <thead>
+                <tr>
+                    <th>Product ID</th>
+                    <th>Product Name</th>
+                    <th>Category</th>
+                    <th>Stock Quantity</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>5001</td>
+                    <td>Syringe 10ml</td>
+                    <td>Medical Supplies</td>
+                    <td>120</td>
+                    <td><span class="status active">In Stock</span></td>
+                    <td>
+                        <button class="view-btn">View</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>5002</td>
+                    <td>Face Mask</td>
+                    <td>PPE</td>
+                    <td>45</td>
+                    <td><span class="status low">Low Stock</span></td>
+                    <td>
+                        <button class="view-btn">View</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>5003</td>
+                    <td>Alcohol 70%</td>
+                    <td>Sanitation</td>
+                    <td>0</td>
+                    <td><span class="status out">Out of Stock</span></td>
+                    <td>
+                        <button class="view-btn">View</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>5004</td>
+                    <td>Gloves</td>
+                    <td>PPE</td>
+                    <td>200</td>
+                    <td><span class="status active">In Stock</span></td>
+                    <td>
+                        <button class="view-btn">View</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<style>
+/* Inventory Section */
+.inventory-section{
+    padding:40px;
+    background:#f2f2f2;
+    min-height:100vh;
+    font-family:Arial, sans-serif;
+}
+
+.inventory-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.inventory-header h1{
+    font-size:45px;
+    color:#333;
+}
+
+.search-box{
+    padding:12px 15px;
+    width:250px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.inventory-table-container{
+    background:#fff;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.inventory-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.inventory-table thead{
+    background:#1793d1;
+    color:#fff;
+}
+
+.inventory-table th,
+.inventory-table td{
+    padding:18px;
+    text-align:left;
+    border-bottom:1px solid #ddd;
+}
+
+.inventory-table th{
+    font-size:20px;
+}
+
+.inventory-table td{
+    font-size:18px;
+}
+
+/* Status */
+.status{
+    padding:8px 15px;
+    border-radius:20px;
+    color:#fff;
+    font-weight:bold;
+    font-size:14px;
+}
+
+.active{
+    background:green;
+}
+
+.low{
+    background:orange;
+}
+
+.out{
+    background:red;
+}
+
+/* Buttons */
+.view-btn{
+    background:#1793d1;
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-right:8px;
+}
+
+.delete-btn{
+    background:red;
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.view-btn:hover{
+    opacity:0.8;
+}
+
+.delete-btn:hover{
+    opacity:0.8;
+}
+</style>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dipolog Medical Supply | Official Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <style>
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: center; /* Centers everything */
+    align-items: center;
+    gap: 40px; /* Space between logo and links */
+    background-color: #0ea5e9;
+    padding: 15px 30px;
+}
+
+/* Logo */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    transform: translateY(-3px);
+    color: #dbeafe;
+}
+</style>
+
+<nav class="navbar">
+    <div class="logo">DMS | Dipolog Medical Supply</div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Products</a>
+        <a href="submit.html">Order Now</a>
+        <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+    </div>
+</nav>
+
+    <style>
+/* Hero Section */
+.hero {
+    background-image: url('image.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+
+    /* Put text on top of image */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+
+    /* Optional dark overlay effect */
+    position: relative;
+}
+
+/* Dark overlay for better text visibility */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+/* Keep text above overlay */
+.hero h1,
+.hero p,
+.hero button {
+    position: relative;
+    z-index: 1;
+}
+
+/* Button style */
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: #0ea5e9;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    transform: translateY(-3px);
+}
+</style>
+
+<section id="home" class="hero">
+    <h1>Reliable Medical Supplies for Dipolog City</h1>
+
+    <p>
+        Serving Hospitals, Clinics, and Medical Professionals
+        with quality tools.
+    </p>
+
+</section>
+
+
+    <footer>
+        <p>&copy; Dipolog Medical Supply. by Stephanie Ecas.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

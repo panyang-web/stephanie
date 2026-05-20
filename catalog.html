@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dipolog Medical Supply | Official Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <style>
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: center; /* Centers everything */
+    align-items: center;
+    gap: 40px; /* Space between logo and links */
+    background-color: #0ea5e9;
+    padding: 15px 30px;
+}
+
+/* Logo */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    transform: translateY(-3px);
+    color: #dbeafe;
+}
+</style>
+
+<nav class="navbar">
+    <div class="logo">DMS | Dipolog Medical Supply</div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Products</a>
+        <a href="submit.html">Order Now</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+
+    </div>
+</nav>
+
+
+<section id="catalog">
+    <h2 style="text-align: center; margin-top: 40px;">Medical Supplies Catalog</h2>
+
+    <div class="catalog-container">
+
+        <!-- Product 1 -->
+      <div class="card" onclick="selectProduct('Surgical Masks'); showProduct(
+    'Surgical Masks',
+    '3-Ply medical grade protection masks for hospitals and clinics.',
+    'MediCare',
+    '₱150.00 / Box',
+    'https://i0.wp.com/www.medtecs.com/wp-content/uploads/Adult-Medical-Face-Mask.jpg'
+)">
+            <img src="https://i0.wp.com/www.medtecs.com/wp-content/uploads/Adult-Medical-Face-Mask.jpg">
+            <h3>Surgical Masks</h3>
+            <p>3-Ply medical grade protection.</p>
+            <p><strong>₱150.00 / Box</strong></p>
+            <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="card" onclick="showProduct(
+            'Digital BP Monitor',
+            'High accuracy blood pressure monitor with digital display.',
+            'Omron',
+            '₱2,500.00',
+            'https://microless.com/cdn/products/58dc0770b52e3ff9c68d306dcbad5d71-hi.jpg'
+        )">
+            <img src="https://microless.com/cdn/products/58dc0770b52e3ff9c68d306dcbad5d71-hi.jpg">
+            <h3>Digital BP Monitor</h3>
+            <p>High accuracy digital reading.</p>
+            <p><strong>₱2,500.00</strong></p>
+                     <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="card" onclick="showProduct(
+            'Infrared Thermometer',
+            'Contactless thermometer with fast 1-second result.',
+            'Rossmax',
+            '₱1,200.00',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNxFfnrXNZHocaAe-_LJ-TqeIqNpRx8RQEqw&s'
+        )">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNxFfnrXNZHocaAe-_LJ-TqeIqNpRx8RQEqw&s">
+            <h3>Infrared Thermometer</h3>
+            <p>Contactless 1-second measurement.</p>
+            <p><strong>₱1,200.00</strong></p>
+                     <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="card" onclick="showProduct(
+            'Hospital Bed',
+            'Adjustable patient hospital bed for medical care.',
+            'HealthPro',
+            '₱21,000.00',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAlINirzeBZ3BBYyTAKUXr-y2Cu7o-Y53jjA&s'
+        )">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAlINirzeBZ3BBYyTAKUXr-y2Cu7o-Y53jjA&s">
+            <h3>Hospital Bed</h3>
+            <p>Medical patient bed.</p>
+            <p><strong>₱21,000.00</strong></p>
+                     <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="card" onclick="showProduct(
+            'Wheelchair',
+            'Manual wheelchair for patient mobility assistance.',
+            'Invacare',
+            '₱8,500.00',
+            'https://www.invacare.co.uk/sites/gb/files/csv_migration/pictures/1685052162_MPIC013117_BEN9NG%20CVO2%20.jpg'
+        )">
+            <img src="https://www.invacare.co.uk/sites/gb/files/csv_migration/pictures/1685052162_MPIC013117_BEN9NG%20CVO2%20.jpg">
+            <h3>Wheelchair</h3>
+            <p>Manual wheelchair.</p>
+            <p><strong>₱8,500.00</strong></p>
+                     <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="card" onclick="showProduct(
+            'Commode Chair',
+            'Provides safe toileting assistance for patients.',
+            'SafeCare',
+            '₱7,500.00',
+            'https://down-ph.img.susercontent.com/file/ca32f100c6927e9ae46b6618d5e4b0f7'
+        )">
+            <img src="https://down-ph.img.susercontent.com/file/ca32f100c6927e9ae46b6618d5e4b0f7">
+            <h3>Commode Chair</h3>
+            <p>Independent toileting support.</p>
+            <p><strong>₱7,500.00</strong></p>
+                     <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="card" onclick="showProduct(
+            'Sterile Gloves',
+            'Pathogen-free medical gloves for surgery and clinics.',
+            'Watsons',
+            '₱869.00',
+            'https://medias.watsons.com.ph/publishing/WTCPH-50024488-front-zoom.jpg?version=1734147893'
+        )">
+            <img src="https://medias.watsons.com.ph/publishing/WTCPH-50024488-front-zoom.jpg?version=1734147893">
+            <h3>Sterile Gloves</h3>
+            <p>Medical sterile gloves.</p>
+            <p><strong>₱869.00</strong></p>
+                     <p><strong>₱7,500.00</strong></p>
+                     <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="card" onclick="showProduct(
+            'Syringe',
+            'Disposable syringe for injecting and measuring liquids.',
+            'Jeida',
+            '₱16.00',
+            'https://jeida.com.ph/image/cache/catalog/Jeida/Product/General%20Item/Syringes/Syringe/Disposable_Syringe-500x500.gif'
+        )">
+            <img src="https://jeida.com.ph/image/cache/catalog/Jeida/Product/General%20Item/Syringes/Syringe/Disposable_Syringe-500x500.gif">
+            <h3>Syringe</h3>
+            <p>Disposable medical syringe.</p>
+            <p><strong>₱16.00</strong></p>
+                     <p><strong>₱7,500.00</strong></p>
+                     <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+        <!-- Product 9 -->
+        <div class="card" onclick="showProduct(
+            'Nebulizer',
+            'Portable nebulizer for respiratory treatment.',
+            'Philips',
+            '₱3,200.00',
+            'https://5.imimg.com/data5/SELLER/Default/2023/8/334110342/FO/PH/SF/32979044/portable-nebulizer-machine.png'
+        )">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/8/334110342/FO/PH/SF/32979044/portable-nebulizer-machine.png">
+            <h3>Nebulizer</h3>
+            <p>Respiratory treatment device.</p>
+            <p><strong>₱3,200.00</strong></p>
+                     <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+        <!-- Product 10 -->
+        <div class="card" onclick="showProduct(
+            'Pulse Oximeter',
+            'Measures oxygen saturation and pulse rate.',
+            'ChoiceMMed',
+            '₱950.00',
+            'https://mdp.mediconeckt.com/wp-content/uploads/2025/06/puls1.webp'
+        )">
+            <img src="https://mdp.mediconeckt.com/wp-content/uploads/2025/06/puls1.webp">
+            <h3>Pulse Oximeter</h3>
+            <p>Monitor oxygen levels.</p>
+            <p><strong>₱950.00</strong></p>
+                     <p><strong>₱7,500.00</strong></p>
+                     <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+        <!-- Product 11 -->
+        <div class="card" onclick="showProduct(
+            'Stethoscope',
+            'Professional stethoscope for doctors and nurses.',
+            'Littmann',
+            '₱4,500.00',
+            'https://medipulseph.com/cdn/shop/files/56203M_Littmann_ClassicIII_MonitoringStethoscope_BlackTube_27inch_2_56b64bad-d995-41f3-9cc9-4e8bed57d898.jpg?v=1716894442&width=1445'
+        )">
+            <img src="https://medipulseph.com/cdn/shop/files/56203M_Littmann_ClassicIII_MonitoringStethoscope_BlackTube_27inch_2_56b64bad-d995-41f3-9cc9-4e8bed57d898.jpg?v=1716894442&width=1445">
+            <h3>Stethoscope</h3>
+            <p>Professional medical stethoscope.</p>
+            <p><strong>₱4,500.00</strong></p>
+                     <p><strong>₱7,500.00</strong></p>
+                     <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+        <!-- Product 12 -->
+        <div class="card" onclick="showProduct(
+            'First Aid Kit',
+            'Complete emergency first aid medical kit.',
+            'MediAid',
+            '₱1,800.00',
+            'https://m.media-amazon.com/images/I/81Kgz8JbriL._AC_UF1000,1000_QL80_.jpg'
+        )">
+            <img src="https://m.media-amazon.com/images/I/81Kgz8JbriL._AC_UF1000,1000_QL80_.jpg">
+            <h3>First Aid Kit</h3>
+            <p>Emergency medical supplies.</p>
+            <p><strong>₱1,800.00</strong></p>
+                     <p><strong>₱7,500.00</strong></p>
+                     <button style="width:auto;" onclick="location.href='submit.html'">
+        Select Product
+    </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Product Overview Modal -->
+<div id="productModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <img id="modalImg" src="" width="200">
+
+        <h2 id="modalTitle"></h2>
+
+        <p><strong>Description:</strong></p>
+        <p id="modalDesc"></p>
+
+        <p><strong>Brand:</strong> <span id="modalBrand"></span></p>
+
+        <p><strong>Price:</strong> <span id="modalPrice"></span></p>
+    </div>
+</div>
+
+<style>
+.catalog-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:#fff;
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+    text-align:center;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.modal{
+    display:none;
+    position:fixed;
+    z-index:1000;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.7);
+}
+
+.modal-content{
+    background:#fff;
+    margin:5% auto;
+    padding:20px;
+    width:80%;
+    max-width:500px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.close{
+    float:right;
+    font-size:30px;
+    cursor:pointer;
+}
+</style>
+
+<script>
+function showProduct(name, desc, brand, price, image){
+    document.getElementById("modalTitle").innerText = name;
+    document.getElementById("modalDesc").innerText = desc;
+    document.getElementById("modalBrand").innerText = brand;
+    document.getElementById("modalPrice").innerText = price;
+    document.getElementById("modalImg").src = image;
+
+    document.getElementById("productModal").style.display = "block";
+}
+
+function closeModal(){
+    document.getElementById("productModal").style.display = "none";
+}
+</script>
+
+<footer>
+        <p>&copy; Dipolog Medical Supply. by Stephanie Ecas.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
